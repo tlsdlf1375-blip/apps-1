@@ -6,7 +6,7 @@
  * 예) "https://script.google.com/macros/s/AKfycb.../exec"
  */
 window.MAUM_CONFIG = {
-  SCRIPT_URL: "",
+  SCRIPT_URL: "https://script.google.com/macros/s/AKfycbxD89_K-UfitQKWMDWpoiNCjTY9jjCABhCwXDQasZkPKgsLjSf7UdpxF21Ix2p0luCJ/exec",
 
   // 화면에 표시될 선생님 호칭 (비워 두면 "선생님")
   TEACHER_NAME: "선생님",
